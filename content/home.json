@@ -1,0 +1,42 @@
+{
+  "name": "Erick Rico",
+  "tagline": "The poetry of everyday places.",
+  "subtitle": "Studying the atmosphere, photographing the world.",
+  "portrait": "",
+  "photography_title": "Photography",
+  "photography_description": "Places, people & atmospheres.",
+  "photography_cover": "",
+  "photography_alt": "Coastal waters at dusk, by Erick Rico",
+  "research_title": "Research",
+  "research_description": "Atmospheric science & climate.",
+  "research_cover": "",
+  "research_alt": "Atmospheric research illustration",
+  "contact_url": "https://t.link/erickrico",
+  "instagram_url": "https://www.instagram.com/_erickrico/",
+  "github_url": "https://github.com/erick-rico",
+  "links": [],
+  "environmental_resources": [
+    {
+      "title": "Recycling 101",
+      "url": "https://www.methodrecycling.com/nz/journal/recycling-101-what-do-the-plastic-codes-mean"
+    },
+    {
+      "title": "ecoDriving",
+      "url": "https://solutions.ca/ecodriving/en/story.html"
+    },
+    {
+      "title": "Water footprint",
+      "url": "https://www.waterfootprint.org/"
+    },
+    {
+      "title": "Carbon footprint calculator",
+      "url": "https://www.nature.org/en-us/get-involved/how-to-help/carbon-footprint-calculator/"
+    }
+  ],
+  "travel_resources": [
+    {
+      "title": "Holafly eSIM · referral link",
+      "url": "https://rwrd.io/8hzfw2v"
+    }
+  ]
+}
