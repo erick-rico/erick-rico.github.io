@@ -1,0 +1,236 @@
+media:
+  input: uploads
+  output: /uploads
+  categories:
+  - image
+  - document
+  rename: safe
+  maxsize: 25MB
+content:
+- name: home
+  label: Home
+  type: file
+  path: content/home.json
+  fields:
+  - name: name
+    label: Display name
+    type: string
+  - name: tagline
+    label: Main phrase
+    type: string
+  - name: subtitle
+    label: Subtitle
+    type: string
+  - name: portrait
+    label: Profile photo
+    type: image
+  - name: photography_title
+    label: Photography card title
+    type: string
+  - name: photography_description
+    label: Photography card subtitle
+    type: string
+  - name: photography_cover
+    label: Photography card image
+    type: image
+  - name: photography_alt
+    label: Photography image description
+    type: string
+  - name: research_title
+    label: Research card title
+    type: string
+  - name: research_description
+    label: Research card subtitle
+    type: string
+  - name: research_cover
+    label: Research card image
+    type: image
+  - name: research_alt
+    label: Research image description
+    type: string
+  - name: contact_url
+    label: Contact / Tapni URL
+    type: string
+  - name: instagram_url
+    label: Instagram URL
+    type: string
+  - name: github_url
+    label: GitHub URL
+    type: string
+  - name: links
+    label: Additional links
+    type: object
+    fields:
+    - name: title
+      label: Label
+      type: string
+    - name: url
+      label: URL
+      type: string
+    list: true
+  - name: environmental_resources
+    label: Environmental resources
+    type: object
+    fields:
+    - name: title
+      label: Label
+      type: string
+    - name: url
+      label: URL
+      type: string
+    list: true
+  - name: travel_resources
+    label: Travel resources
+    type: object
+    fields:
+    - name: title
+      label: Label
+      type: string
+    - name: url
+      label: URL
+      type: string
+    list: true
+- name: photography
+  label: Photography
+  type: file
+  path: content/photography.json
+  fields:
+  - name: title
+    label: Page title
+    type: string
+  - name: intro
+    label: Introduction
+    type: text
+  - name: cover
+    label: Cover photo
+    type: image
+  - name: cover_alt
+    label: Cover photo description
+    type: string
+  - name: about
+    label: Behind the lens
+    type: text
+  - name: collections
+    label: Selected collections
+    type: object
+    fields:
+    - name: title
+      label: Collection name
+      type: string
+    - name: description
+      label: Description
+      type: text
+    - name: cover
+      label: Collection cover
+      type: image
+    - name: images
+      label: Gallery photographs
+      type: object
+      fields:
+      - name: image
+        label: Photo
+        type: image
+        required: true
+      - name: caption
+        label: Caption / description
+        type: string
+      list: true
+    list: true
+- name: research
+  label: Research
+  type: file
+  path: content/research.json
+  fields:
+  - name: name
+    label: Academic name
+    type: string
+  - name: headline
+    label: Research interests
+    type: text
+  - name: bio
+    label: Short biography
+    type: text
+  - name: cover
+    label: Research cover
+    type: image
+  - name: cover_alt
+    label: Cover description
+    type: string
+  - name: cv
+    label: Academic CV
+    type: object
+    fields:
+    - name: description
+      label: Description
+      type: text
+    - name: file
+      label: CV PDF
+      type: file
+      options:
+        extensions:
+        - pdf
+  - name: thesis
+    label: Master's thesis
+    type: object
+    fields:
+    - name: title
+      label: Thesis title
+      type: string
+    - name: description
+      label: Abstract / description
+      type: text
+    - name: file
+      label: Thesis PDF
+      type: file
+      options:
+        extensions:
+        - pdf
+    - name: url
+      label: Repository / official thesis link
+      type: string
+  - name: publications
+    label: Publications
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: authors
+      label: Authors
+      type: string
+    - name: venue
+      label: Journal / year / status
+      type: string
+    - name: description
+      label: Description
+      type: text
+    - name: url
+      label: DOI / publication URL
+      type: string
+    - name: file
+      label: PDF (optional)
+      type: file
+      options:
+        extensions:
+        - pdf
+    list: true
+  - name: projects
+    label: Research projects
+    type: object
+    fields:
+    - name: title
+      label: Project title
+      type: string
+    - name: description
+      label: Description
+      type: text
+    - name: url
+      label: Project / code URL
+      type: string
+    - name: image
+      label: Project image
+      type: image
+    list: true
+settings:
+  content:
+    merge: true
