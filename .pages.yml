@@ -231,6 +231,22 @@ content:
       label: Project image
       type: image
     list: true
+  - name: academic_profiles
+    label: Academic profiles (ORCID, Google Scholar, etc.)
+    type: object
+    fields:
+    - name: title
+      label: Profile name
+      type: string
+      required: true
+    - name: url
+      label: Profile URL
+      type: string
+      required: true
+    list: true
+  - name: academic_email
+    label: Public academic email (optional)
+    type: string
 settings:
   content:
     merge: true
