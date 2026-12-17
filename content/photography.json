@@ -1,0 +1,33 @@
+{
+  "title": "The poetry of everyday places.",
+  "intro": "A visual exploration of places, people and atmospheres.",
+  "cover": "",
+  "cover_alt": "Coastal waters at dusk, by Erick Rico",
+  "about": "Photographing the world with a Sony A7 III and a 50 mm lens. An ongoing personal archive of light, geometry and atmosphere.",
+  "collections": [
+    {
+      "title": "Urban rhythms",
+      "description": "Life between buildings.",
+      "cover": "",
+      "images": []
+    },
+    {
+      "title": "Where land meets sea",
+      "description": "Coastal landscapes and quiet horizons.",
+      "cover": "",
+      "images": []
+    },
+    {
+      "title": "Northern stillness",
+      "description": "Seasons of silence.",
+      "cover": "",
+      "images": []
+    },
+    {
+      "title": "Human moments",
+      "description": "People and their surroundings.",
+      "cover": "",
+      "images": []
+    }
+  ]
+}
